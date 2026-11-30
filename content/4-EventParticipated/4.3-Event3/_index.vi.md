@@ -18,8 +18,6 @@ pre: " <b>4.3.</b> "
 
 Tiến sĩ Werner Vogels đã dành hơn hai mươi năm xây dựng hạ tầng cho Amazon và AWS. Trong buổi trò chuyện tổ chức cho cộng đồng First Cloud AI Journey, ông chia sẻ bài học từ quãng thời gian đó và nói về việc làm lập trình viên khi AI đã có thể viết code. Mình đến với suy nghĩ sẽ nghe về công nghệ, nhưng ra về lại nghĩ nhiều nhất về thói quen làm việc: cách chọn công cụ, cách trình bày đánh đổi và cách tiếp tục học.
 
-{{< event-photo file="fireside_1.jpg" alt="Slide mở đầu của First Cloud AI Journey ghi chủ đề và ngày 02/10/2026" caption="Slide mở đầu buổi Fireside Chat." >}}
-
 ## Điều mình học được
 
 ### Chọn công cụ theo khối lượng công việc thực tế

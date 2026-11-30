@@ -18,8 +18,6 @@ pre: " <b>4.3.</b> "
 
 Dr. Werner Vogels has spent more than two decades building the infrastructure behind Amazon and AWS. In this fireside chat organized for the First Cloud AI Journey community, he shared lessons from that work and talked about what it means to be a developer when AI can write code. I came in expecting a talk about technology and left thinking mostly about habits: how to choose tools, how to talk about trade-offs and how to keep learning.
 
-{{< event-photo file="fireside_1.jpg" alt="First Cloud AI Journey opening slide showing the event title and 2 October 2026" caption="The opening slide of the fireside chat." >}}
-
 ## What I learned
 
 ### Match the tool to the workload
