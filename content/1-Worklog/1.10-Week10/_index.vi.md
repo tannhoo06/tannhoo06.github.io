@@ -20,9 +20,9 @@ pre: " <b>1.10.</b> "
 | --- | --- | --- | --- | --- |
 | 2 | - Tạo Lightsail host ở Singapore<br>- Gắn static IP và tạo bản ghi DNS cho origin<br>- Bật VPC peering cho Lightsail | 16/11/2026 | 16/11/2026 | [Workshop 5.4 bước 1](../../5-workshop/5.4-deploy/) |
 | 3 | - Tạo PostgreSQL instance private:<br>&emsp;+ Single-AZ, có mã hóa, nằm trong private subnet<br>&emsp;+ Security Group chỉ mở port 5432 cho IP private của Lightsail<br>- Kiểm tra kết nối với TLS `verify-full` | 17/11/2026 | 17/11/2026 | [Workshop 5.4 bước 2](../../5-workshop/5.4-deploy/) |
-| 4 | - Chuyển mã nguồn lên host<br>- Cài đặt ban đầu cho Ubuntu: Docker, Caddy, firewall<br>- Tạo tài khoản ứng dụng và một tài khoản backup chỉ đọc riêng trong PostgreSQL | 18/11/2026 | 18/11/2026 | [Workshop 5.4 bước 3–4](../../5-workshop/5.4-deploy/) |
-| 5 | - Tạo Cognito user pool và public app client<br>- Cấu hình callback URL và PKCE<br>- Cấu hình Google làm identity provider | 19/11/2026 | 19/11/2026 | [Workshop 5.5 bước 1–2](../../5-workshop/5.5-auth/) |
-| 6 | - Triển khai Lambda Pre sign-up để liên kết tài khoản Google đã xác minh với tài khoản có sẵn<br>- Thử đăng nhập bằng tài khoản mới và tài khoản đã có<br>- Viết và đăng ba bài blog về AWS (17–19/11) | 20/11/2026 | 20/11/2026 | [Workshop 5.5 bước 2](../../5-workshop/5.5-auth/)<br>[Các bài blog của mình](../../3-blogsposted/) |
+| 4 | - Chuyển mã nguồn lên host<br>- Cài đặt ban đầu cho Ubuntu: Docker, Caddy, firewall<br>- Tạo tài khoản ứng dụng và một tài khoản backup chỉ đọc riêng trong PostgreSQL | 18/11/2026 | 18/11/2026 | [Workshop 5.4 bước 3-4](../../5-workshop/5.4-deploy/) |
+| 5 | - Tạo Cognito user pool và public app client<br>- Cấu hình callback URL và PKCE<br>- Cấu hình Google làm identity provider | 19/11/2026 | 19/11/2026 | [Workshop 5.5 bước 1-2](../../5-workshop/5.5-auth/) |
+| 6 | - Triển khai Lambda Pre sign-up để liên kết tài khoản Google đã xác minh với tài khoản có sẵn<br>- Thử đăng nhập bằng tài khoản mới và tài khoản đã có<br>- Viết và đăng ba bài blog về AWS (17-19/11) | 20/11/2026 | 20/11/2026 | [Workshop 5.5 bước 2](../../5-workshop/5.5-auth/)<br>[Các bài blog của mình](../../3-blogsposted/) |
 
 ## Kết quả đạt được tuần 10
 

@@ -12,20 +12,16 @@ From 14 September to 14 December 2026, I took part in the First Cloud AI Journey
 
 | No. | Criterion | What I assessed | Good | Fair | Average |
 | ---: | --- | --- | :---: | :---: | :---: |
-| 1 | Share of the work | How much of the team's work I took on and completed | ⬜ | ✅ | ⬜ |
-| 2 | Impact of my work | What improved for Ownword or the team because of my work | ✅ | ⬜ | ⬜ |
-| 3 | Initiative | Whether I spotted gaps, suggested changes, or volunteered to help | ⬜ | ✅ | ⬜ |
-| 4 | Teamwork | How well I kept teammates informed, listened, and helped when needed | ✅ | ⬜ | ⬜ |
-| 5 | Learning efficiency | How I used my time when I got stuck and when I asked for help | ⬜ | ✅ | ⬜ |
-| 6 | Responding to feedback | How I used feedback to improve my work | ✅ | ⬜ | ⬜ |
-| 7 | Understanding AWS basics | Whether I can explain what the AWS services I studied do and when to use them | ✅ | ⬜ | ⬜ |
-| 8 | Applying AWS to Ownword | How well the services I helped set up fit the project's needs | ✅ | ⬜ | ⬜ |
-| 9 | Meeting deadlines | Whether I delivered when promised and flagged delays early | ✅ | ⬜ | ⬜ |
-| 10 | Prioritizing work | Whether I focused on what the team needed most | ⬜ | ✅ | ⬜ |
-| 11 | Consistency | How steadily I made progress and kept my worklog up to date | ✅ | ⬜ | ⬜ |
-| 12 | Quality of work | How well I checked my work and how much rework it left for teammates | ✅ | ⬜ | ⬜ |
+| 1 | Technical knowledge | Understanding AWS services, concepts and when to use them | ✅ | ⬜ | ⬜ |
+| 2 | Self-learning & research | Finding explanations and improving knowledge when I was stuck | ⬜ | ✅ | ⬜ |
+| 3 | Proactiveness at work | Spotting gaps, proposing changes and offering help without being asked | ⬜ | ✅ | ⬜ |
+| 4 | Discipline & compliance | Meeting deadlines, following internship rules and keeping work on track | ⬜ | ✅ | ⬜ |
+| 5 | Communication skills | Sharing progress clearly, listening and raising issues early | ✅ | ⬜ | ⬜ |
+| 6 | Teamwork | Coordinating with Gi Group and helping teammates when needed | ✅ | ⬜ | ⬜ |
+| 7 | Problem-solving ability | Diagnosing failures, testing fixes and deciding what to try next | ⬜ | ✅ | ⬜ |
+| 8 | Contribution to the Workshop | Reproducing the lab, testing Ownword and documenting evidence | ✅ | ⬜ | ⬜ |
 
-I rated myself **Good** on eight criteria where I can point to clear evidence. I can explain the AWS services I studied and when to use them, the parts of Ownword I tested work as intended, I kept my worklog up to date every week, and I delivered my tasks on time and checked them before handing them over. I chose **Fair** for four criteria where I know I can still grow. Our team leader carried the largest share of the work and the architecture decisions, I could have proposed changes more often instead of waiting to be asked, and I sometimes spent too long on one problem before asking for help or deciding what mattered most.
+I rated myself **Good** on four criteria where I can point to clear evidence. I can explain the AWS services I studied and when to use them, communicate progress clearly, work effectively with Gi Group, and contribute to the lab and report. I chose **Fair** for four criteria where I know I can still grow: I can learn and research more efficiently, be more proactive, maintain discipline under competing priorities, and diagnose complex problems faster.
 
 ## My contribution to Ownword
 

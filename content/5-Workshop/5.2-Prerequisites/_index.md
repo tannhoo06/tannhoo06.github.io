@@ -31,7 +31,7 @@ Download {{< workshop-download "downloads/ownword-lab-source-c8a903e.tar.gz" "ow
 Open a shell in the directory that contains the archive.
 
 ```bash
-printf '%s  %s\n' 'cedab64087823fb158e4deb9873a1923fb0e4bed32af83be900d2a33930fa9cd' \
+printf '%s  %s\n' '395365bc5f3d86e1f2e3d22a54e61cde7620440218047aa5eb8b22e8452863ed' \
   'ownword-lab-source-c8a903e.tar.gz' | sha256sum -c -
 tar -tzf ownword-lab-source-c8a903e.tar.gz | head -30
 ```
