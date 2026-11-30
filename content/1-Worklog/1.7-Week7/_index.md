@@ -2,6 +2,7 @@
 title: "Week 7: Serverless and identity: AWS Lambda, Amazon Cognito and VPC Peering"
 date: 2026-11-13
 weight: 7
+description: "26/10-01/11/2026"
 chapter: false
 pre: " <b>1.7.</b> "
 ---

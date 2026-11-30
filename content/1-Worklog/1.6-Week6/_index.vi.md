@@ -2,6 +2,7 @@
 title: "Tuần 6: Lớp biên và giám sát: CloudFront, AWS WAF và CloudWatch"
 date: 2026-11-13
 weight: 6
+description: "19/10-25/10/2026"
 chapter: false
 pre: " <b>1.6.</b> "
 ---

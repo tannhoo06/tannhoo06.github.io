@@ -2,6 +2,7 @@
 title: "Tuần 2: Mạng với Amazon VPC và máy chủ với Amazon EC2"
 date: 2026-11-13
 weight: 2
+description: "21/09-27/09/2026"
 chapter: false
 pre: " <b>1.2.</b> "
 ---

@@ -2,6 +2,7 @@
 title: "Tuần 4: Cơ sở dữ liệu với Amazon RDS và host đơn giản với Amazon Lightsail"
 date: 2026-11-13
 weight: 4
+description: "05/10-11/10/2026"
 chapter: false
 pre: " <b>1.4.</b> "
 ---

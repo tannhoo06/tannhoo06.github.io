@@ -2,6 +2,7 @@
 title: "Week 8: Security and reliability: KMS, Secrets Manager, SNS/SQS and AWS Backup"
 date: 2026-11-13
 weight: 8
+description: "02/11-08/11/2026"
 chapter: false
 pre: " <b>1.8.</b> "
 ---

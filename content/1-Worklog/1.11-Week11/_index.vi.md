@@ -1,7 +1,8 @@
 ---
-title: "Tuần 11: Ownword: đăng nhập bằng Cognito, chạy ứng dụng và CloudFront"
+title: "Tuần 11: Ownword: chạy ứng dụng, CloudFront, sao lưu và kiểm chứng"
 date: 2026-11-13
 weight: 11
+description: "23/11-29/11/2026"
 chapter: false
 pre: " <b>1.11.</b> "
 ---
@@ -10,22 +11,23 @@ pre: " <b>1.11.</b> "
 
 ## Mục tiêu tuần 11
 
-- Cấu hình đăng nhập bằng email và Google với Amazon Cognito.
 - Chạy Ownword và public qua CloudFront và AWS WAF.
+- Sao lưu database lên S3, cảnh báo khi bản sao lưu bị cũ và kiểm chứng hệ thống.
 
 ## Công việc trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
-| 2 | - Tạo Cognito user pool và public app client<br>- Cấu hình callback URL và PKCE | 23/11/2026 | 23/11/2026 | [Workshop 5.5 bước 1](../../5-workshop/5.5-auth/) |
-| 3 | - Cấu hình Google làm identity provider<br>- Triển khai Lambda Pre sign-up để liên kết tài khoản Google đã xác minh với tài khoản có sẵn<br>- Thử đăng nhập bằng tài khoản mới và tài khoản đã có | 24/11/2026 | 24/11/2026 | [Workshop 5.5 bước 2](../../5-workshop/5.5-auth/) |
-| 4 | - Chuẩn bị thông tin xác thực cho các nhà cung cấp model (Amazon Bedrock và OpenRouter)<br>- Chỉ lưu key của model trên server | 25/11/2026 | 25/11/2026 | [Workshop 5.5 bước 3](../../5-workshop/5.5-auth/) |
-| 5 | - Build và chạy ứng dụng kết nối RDS<br>- Chạy migration database và kiểm tra log ứng dụng | 26/11/2026 | 26/11/2026 | [Workshop 5.5 bước 4](../../5-workshop/5.5-auth/#launch-app) |
-| 6 | - Yêu cầu chứng chỉ ACM cho tên miền public<br>- Tạo CloudFront distribution đứng trước origin Caddy<br>- Gắn web ACL của AWS WAF<br>- Kiểm tra ứng dụng qua URL public | 27/11/2026 | 27/11/2026 | [Workshop 5.5 bước 5](../../5-workshop/5.5-auth/) |
+| 2 | - Chuẩn bị thông tin xác thực cho các nhà cung cấp model (Amazon Bedrock và OpenRouter), chỉ lưu key trên server<br>- Build và chạy ứng dụng kết nối RDS<br>- Chạy migration database và kiểm tra log ứng dụng | 23/11/2026 | 23/11/2026 | [Workshop 5.5 bước 3–4](../../5-workshop/5.5-auth/#launch-app) |
+| 3 | - Yêu cầu chứng chỉ ACM cho tên miền public<br>- Tạo CloudFront distribution đứng trước origin Caddy<br>- Gắn web ACL của AWS WAF và kiểm tra URL public | 24/11/2026 | 24/11/2026 | [Workshop 5.5 bước 5](../../5-workshop/5.5-auth/) |
+| 4 | - Tạo S3 bucket private cho bản sao lưu, bucket lưu access log và một định danh riêng cho việc sao lưu<br>- Kiểm tra bản sao trên S3<br>- Khôi phục bản export vào một container PostgreSQL tách biệt | 25/11/2026 | 25/11/2026 | [Workshop 5.6 bước 1–3](../../5-workshop/5.6-operations/) |
+| 5 | - Gửi metric `BackupFresh` mỗi giờ<br>- Tạo CloudWatch alarm và SNS topic được mã hóa bằng KMS<br>- Kiểm tra email cảnh báo có đến | 26/11/2026 | 26/11/2026 | [Workshop 5.6 bước 4–5](../../5-workshop/5.6-operations/) |
+| 6 | - Chạy các bước kiểm chứng:<br>&emsp;+ Request hợp lệ được lưu vào database<br>&emsp;+ Kiểm tra CloudWatch Logs<br>&emsp;+ Request không hợp lệ bị từ chối<br>- Ước tính chi phí hằng tháng bằng AWS Pricing Calculator | 27/11/2026 | 27/11/2026 | [Workshop 5.7 Kiểm chứng](../../5-workshop/5.7-verification/) |
 
 ## Kết quả đạt được tuần 11
 
-- Thiết lập Cognito user pool cho phép đăng nhập bằng email, mật khẩu và Google, dùng luồng OAuth code có PKCE.
-- Triển khai Lambda Pre sign-up để người học đã có tài khoản khi đăng nhập bằng Google vẫn giữ được WordBoard.
 - Chạy được Ownword trên Lightsail, kết nối với RDS private.
 - Public ứng dụng qua CloudFront với chứng chỉ ACM và web ACL của AWS WAF.
+- Thiết lập export PostgreSQL hằng ngày lên S3 bucket private có mã hóa và thử khôi phục thành công vào database tách biệt.
+- Cấu hình CloudWatch alarm `BackupFresh` gửi email cho người vận hành qua SNS topic được mã hóa bằng KMS.
+- Vượt qua các bước kiểm chứng cho request hợp lệ, ghi log và request không hợp lệ, đồng thời ước tính chi phí hằng tháng cho bản pilot.

@@ -2,6 +2,7 @@
 title: "Tuần 1: Làm quen với AWS: tài khoản, ngân sách và IAM"
 date: 2026-11-13
 weight: 1
+description: "14/09-20/09/2026"
 chapter: false
 pre: " <b>1.1.</b> "
 ---

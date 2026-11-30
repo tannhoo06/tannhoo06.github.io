@@ -2,6 +2,7 @@
 title: "Tuần 5: Container: Docker, Amazon ECR và Lightsail Containers"
 date: 2026-11-13
 weight: 5
+description: "12/10-18/10/2026"
 chapter: false
 pre: " <b>1.5.</b> "
 ---

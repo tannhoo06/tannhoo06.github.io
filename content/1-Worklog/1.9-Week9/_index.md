@@ -2,6 +2,7 @@
 title: "Week 9: CI/CD with GitHub Actions and the Ownword proposal"
 date: 2026-11-13
 weight: 9
+description: "09/11-15/11/2026"
 chapter: false
 pre: " <b>1.9.</b> "
 ---

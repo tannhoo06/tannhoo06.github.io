@@ -2,6 +2,7 @@
 title: "Tuần 7: Serverless và định danh: AWS Lambda, Amazon Cognito và VPC Peering"
 date: 2026-11-13
 weight: 7
+description: "26/10-01/11/2026"
 chapter: false
 pre: " <b>1.7.</b> "
 ---

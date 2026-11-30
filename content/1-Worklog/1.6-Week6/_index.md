@@ -2,6 +2,7 @@
 title: "Week 6: Edge and monitoring: CloudFront, AWS WAF and CloudWatch"
 date: 2026-11-13
 weight: 6
+description: "19/10-25/10/2026"
 chapter: false
 pre: " <b>1.6.</b> "
 ---

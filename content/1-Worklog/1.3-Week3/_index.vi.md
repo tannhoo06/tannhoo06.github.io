@@ -2,6 +2,7 @@
 title: "Tuần 3: IAM role cho EC2, AWS CLI và Amazon S3"
 date: 2026-11-13
 weight: 3
+description: "28/09-04/10/2026"
 chapter: false
 pre: " <b>1.3.</b> "
 ---
